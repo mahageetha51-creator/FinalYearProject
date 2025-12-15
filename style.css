@@ -1,0 +1,31 @@
+* {
+    margin: 0%;
+    padding: 0%;
+}
+
+.h1 {
+    align-items: center;
+}
+
+.class {
+    display: flex;
+    justify-content: space-around;
+    color: black;
+    background-color: linen;
+    font-size: medium;
+    flex-direction: row;
+    padding: 20px;
+    margin: 20px;
+
+}
+
+button {
+    padding: 5px;
+    font-size: 15px;
+    cursor: pointer;
+    border-radius: 50px;
+    border: none;
+    color:  rgb(123, 242, 247);
+    background-color: tomato;
+
+}

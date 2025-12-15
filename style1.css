@@ -1,0 +1,14 @@
+body{
+    background-color: black;
+    color: white;
+    padding:200px;
+}
+#btn{
+    padding: 10px;
+    margin:20px;
+    background-color:rgb(209, 54, 20);
+    color: white;
+}
+.class1{
+    margin-top: 20px;
+}
